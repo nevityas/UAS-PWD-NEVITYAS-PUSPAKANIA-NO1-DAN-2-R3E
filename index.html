@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>UNINDRA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <img src="Logo-unindra-fix.png" class="logo">
+    <div class="judul">
+        <h1>UNIVERSITAS INDRAPRASTA PGRI</h1>
+        <p>Jl. Nangka No.58 Tanjung Barat - Jaksel</p>
+    </div>
+</div>
+
+<!-- FRAME -->
+<div class="frame">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h3>TAMPIL DATA<br>KAMPUS A</h3>
+        <button onclick="showInput()">Input Data Mahasiswa</button>
+        <button onclick="showTampil()">Tampil Data Mahasiswa</button>
+        <button onclick="showJadwal()">Jadwal Kuliah Mahasiswa</button>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <!-- INPUT DATA -->
+        <div id="inputData">
+            <h2>Input Data Mahasiswa</h2>
+
+            <form>
+                <table>
+                    <tr>
+                        <td>NPM</td>
+                        <td>:</td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td>Nama</td>
+                        <td>:</td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td>Alamat</td>
+                        <td>:</td>
+                        <td><textarea></textarea></td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" style="text-align:center">
+                            <button type="submit">Submit</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+
+        <!-- TAMPIL DATA -->
+        <div id="tampilData" style="display:none;">
+            <h2>Tampil Data Mahasiswa</h2>
+
+            <table class="jadwal">
+                <tr>
+                    <th>NPM</th>
+                    <th>Nama</th>
+                    <th>Alamat</th>
+                </tr>
+                <tr>
+                    <td>202433500253</td>
+                    <td>Nevityas Puspakania</td>
+                    <td>Jakarta</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- JADWAL -->
+        <div id="jadwalKuliah" style="display:none;">
+            <h2 class="judul-jadwal">Jadwal Kuliah</h2>
+
+            <table class="jadwal">
+                <tr>
+                    <th class="waktu">Waktu</th>
+                    <th class="senin">Senin</th>
+                    <th class="selasa">Selasa</th>
+                    <th class="rabu">Rabu</th>
+                    <th class="kamis">Kamis</th>
+                </tr>
+
+                <tr>
+                    <td class="waktu">08:00 - 09:30</td>
+                    <td class="senin">Matematika Diskrit</td>
+                    <td class="selasa">Algoritma dan Pemrograman</td>
+                    <td class="rabu" rowspan="2">Sistem Operasi</td>
+                    <td class="kamis">Bahasa Inggris</td>
+                </tr>
+
+                <tr>
+                    <td class="waktu">09:30 - 11:00</td>
+                    <td class="senin">Jaringan Komputer</td>
+                    <td class="selasa">Kalkulus</td>
+                    <td class="kamis">Pemrograman Web</td>
+                </tr>
+
+                <tr>
+                    <td class="waktu">11:00 - 12:30</td>
+                    <td class="senin" colspan="2">Proyek Akhir</td>
+                    <td class="rabu">Pemrograman Mobile</td>
+                    <td class="kamis">Kecerdasan Buatan</td>
+                </tr>
+
+                <tr>
+                    <td class="waktu">13:00 - 14:30</td>
+                    <td class="senin">Manajemen Basis Data</td>
+                    <td class="selasa">Arsitektur Komputer</td>
+                    <td class="rabu">Keamanan Siber</td>
+                    <td class="kamis"></td>
+                </tr>
+
+                <tr>
+                    <td colspan="5" class="istirahat">Istirahat</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    Created By @202433500253 - Nevityas Puspakania Tahun 2024-25
+</div>
+
+<!-- SCRIPT -->
+<script>
+    function hideAll() {
+        document.getElementById("inputData").style.display = "none";
+        document.getElementById("tampilData").style.display = "none";
+        document.getElementById("jadwalKuliah").style.display = "none";
+    }
+
+    function showInput() {
+        hideAll();
+        document.getElementById("inputData").style.display = "block";
+    }
+
+    function showTampil() {
+        hideAll();
+        document.getElementById("tampilData").style.display = "block";
+    }
+
+    function showJadwal() {
+        hideAll();
+        document.getElementById("jadwalKuliah").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
